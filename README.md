@@ -6,9 +6,11 @@
 
 游戏更新后，我可能没法及时跟进汉化。如果新版本用不了补丁，或发现漏译、错译，欢迎[提交 Issue](https://github.com/QianLieXian/LoveManiac-Chinese-Patch/issues/new)。请写明游戏版本、补丁版本和遇到问题的位置，有截图更好。请勿上传游戏本体或存档。
 
+**2026-12-20 · 安卓修复版 v1.0.1**　同步更新 Godot 资源索引，修复中文资源被截断引起的启动异常。修正部分中文语言表加载失败的问题。 已在 Android 14 雷电模拟器进入游戏主菜单，未做全流程测试。Windows 补丁保持不变。请使用原版 APK 重新打补丁，沿用上次的本机密钥可覆盖安装旧汉化版。建议先备份存档。
+
 ## Android 版 · 0.3.6_2
 
-1. 在 **Windows x64 电脑** 上下载 [LoveManiac-Android-ZH-CN.bat](https://github.com/QianLieXian/LoveManiac-Chinese-Patch/releases/download/v1.0.0/LoveManiac-Android-ZH-CN.bat)，与对应的原版 APK 放在同一可写文件夹。不要在手机上运行 BAT。
+1. 在 **Windows x64 电脑** 上下载 [LoveManiac-Android-ZH-CN.bat](https://github.com/QianLieXian/LoveManiac-Chinese-Patch/releases/download/v1.0.1/LoveManiac-Android-ZH-CN.bat)，与对应的原版 APK 放在同一可写文件夹。不要在手机上运行 BAT。
 2. 安装 [JDK 17 或更高版本](https://adoptium.net/temurin/releases/)，确保命令行能运行 java 和 keytool。双击 BAT。缺少 Node.js 24 或 Android Build Tools 35.0.0 时，可按提示输入 y 下载并校验。建议预留 4 GB 空间。
 3. 看到 OK 后，把同目录的 **LoveManiac-0.3.6_2-ZH-CN.apk** 传到手机安装。原版 APK 保持不变。此补丁不含游戏、签名私钥或存档。
 
@@ -16,7 +18,7 @@
 
 适配的原版 APK SHA-256 为 **0c2ba21236b7070d2533cb03d0ae47cbc05292c7a634a16b912be76ac94068a5**。
 
-安卓 BAT SHA-256 为 **7f34dad14a9de92e6de0c00f490cd91e938c682350007e8593456f3fdf035fe8**。
+安卓 BAT SHA-256 为 **41f4c77489d7698e5927aaf41db9f3ec700cb048ef4e779b294350c2416c13d5**。
 
 已验证打包、签名和对齐，未在安卓真机上完整试玩。
 
